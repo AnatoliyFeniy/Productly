@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.flex {
+    display: flex;
+}
+
+/* --------------------------------------header------------------------------------ */
+.header-wrap {
+    width: 1400px;
+    height: 78px;
+    align-items: center;
+}
+
+.header-logo {
+    width: 185.19px;
+    height: 31.97px;
+    margin-top: 22px;
+    margin-left: 144px;
+}
+
+.header-menu {
+    margin-left: 320px;
+    margin-top: 24px;
+    gap: 25px;
+}
+
+.header-items {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    color: #2F281E;
+}
+
+.header-btn1 {
+    width: 102px;
+    height: 46px;
+    margin-top: 15px;
+    margin-left: 29px;
+    background-color: white;
+    border-radius: 5px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    color: #173A56;
+    box-shadow: 0 4px 4px 0 #00000040;
+}
+
+.header-btn2 {
+    width: 102px;
+    height: 46px;
+    margin-top: 15px;
+    margin-left: 15px;
+    background-color: #FF9900;
+    border-radius: 5px;
+    border: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    box-shadow: 0 4px 4px 0 #00000040;
+}
+
+/* --------------------------------------section 1------------------------------------ */
+.sec1-wrap {
+    width: 1123px;
+    height: 494px;
+    margin-top: 50px;
+    margin-left: 145px;
+}
+
+.sec1-info {
+    width: 518px;
+    height: 332px;
+    margin-top: 83px;
+
+    h1 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 44px;
+        line-height: 54px;
+        color: #2F281E;
+    }
+
+    .sec1-text {
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 28px;
+        color: #544837;
+        margin-top: 30px;
+    }
+}
+
+.sec1-buttons {
+    margin-top: 51px;
+    gap: 30px;
+    align-items: center;
+
+    .sec1-button {
+        width: 175px;
+        height: 53px;
+        border-radius: 4px;
+        background-color: #FF9900;
+        border: none;
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        color: #FFFFFF;
+    }
+}
+
+.sec1-btn2 {
+    gap: 8.5px;
+
+    img {
+        width: 20px;
+        height: 17px;
+    }
+
+    p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        color: #FF9900;
+    }
+}
+
+/* --------------------------------------section 2------------------------------------ */
+.sec2-wrap {
+    width: 1123px;
+    height: 543px;
+    margin-top: 117px;
+}
+
+.sec2-title {
+    margin-left: 294px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    text-align: center;
+}
+
+.sec2-info {
+    margin-top: 54px;
+    gap: 45px;
+    margin-left: 310px;
+}
+
+.sec2-items {
+    width: 240px;
+    height: 204px;
+
+    .sec2-subtitle {
+        margin-top: 30px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-size: 22px;
+        line-height: 100%;
+        color: #2F281E;
+    }
+
+    p {
+        margin-top: 13px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 26px;
+        color: #544837;
+    }
+}
+
+.sec2-button {
+    width: 175px;
+    height: 53px;
+    border-radius: 4px;
+    background-color: #FF9900;
+    border: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    margin-top: 34px;
+    margin-left: 460px;
+}
